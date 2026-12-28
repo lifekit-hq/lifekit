@@ -3,7 +3,18 @@
 [![CI](https://github.com/lifekit-hq/lifekit/actions/workflows/test.yml/badge.svg)](https://github.com/lifekit-hq/lifekit/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![Status](https://img.shields.io/badge/status-pre--alpha-orange.svg)](#status)
+[![Status](https://img.shields.io/badge/status-archived-lightgrey.svg)](#status)
+
+> [!NOTE]
+> **Archived on December 17, 2026.** This repository is frozen and read-only.
+
+**Vision.** Your knowledge lives as plain Markdown that you own, and any AI runtime can be plugged in on top of it.
+
+**What it did.** It was a Python command-line tool and a set of schemas for a personal AI setup. It created a directory of Markdown and YAML files, ran daily routines, and scouted sources for items that could improve the setup.
+
+**Why it was retired.** The Markdown vault took over the job this framework was built for, so the work stopped after 15 commits and was never released.
+
+**Successor.** The memory vault, which is kept private, and [lifekit-stack](https://github.com/lifekit-hq/lifekit-stack), the self-hosted platform that runs the agents on top of it.
 
 **A file-based framework for building your own persistent AI collaborator.**
 
@@ -28,7 +39,7 @@ lifekit owns the **knowledge layer** — schemas, templates, scout, curator, rou
 
 ## Status
 
-🚧 **Pre-alpha skeleton.** The core schemas and static-portion scripts work; runtime wiring is per-adopter. Not yet released.
+Archived on December 17, 2026. Frozen and read-only. The core schemas and the static scripts work; runtime wiring was left to each adopter. Never released.
 
 ## Why now
 
@@ -81,17 +92,23 @@ docs/                   philosophy, design decisions, runbooks
 tests/                  unit + integration
 ```
 
-## Quick start (target UX, not yet wired)
+## Example run
 
-```bash
-pip install lifekit
-lifekit init                       # creates ~/.life/ from templates
-lifekit onboard                    # interactive wizard, populates domains
-lifekit run morning-brief          # prints brief to stdout
-lifekit scout --lens system        # runs scout, writes to ledger + proposals
-lifekit refresh                    # updates last_updated + infers gaps
-lifekit curator daemon             # start the queue-drain daemon
+A captured run of three commands against the fictional Jane Doe instance in `examples/jane-doe/` is in [`docs/examples/jane-doe-run.md`](docs/examples/jane-doe-run.md). The short version:
+
+```console
+$ lifekit status
+instance: <your copy of examples/jane-doe>
+  domains: 7 file(s)
+  routines config: present
+  scout sources: present
+
+$ lifekit refresh --dry-run
+date updates: 7
+inferred gaps in gaps.md: 1
 ```
+
+The morning brief in the same captured run states what the example data does not yet contain, rather than inventing it.
 
 ## License
 
