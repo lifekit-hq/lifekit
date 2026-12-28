@@ -14,7 +14,7 @@ A file-based framework for building your own persistent AI collaborator. Your kn
 | `src/lifekit/emitters/`| translate canonical `workflows.yaml` to runtime formats (currently LangGraph cron)           |
 | `templates/`          | the files `lifekit init` scaffolds — the canonical instance schema                            |
 | `examples/jane-doe/`  | a complete, runnable example instance                                                         |
-| `docs/`               | getting-started, philosophy (the memory-tier argument), prompt templates                      |
+| `docs/`               | getting-started, philosophy (the memory-tier argument), example run                           |
 
 ## Commands
 
